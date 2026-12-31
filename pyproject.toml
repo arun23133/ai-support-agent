@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-support-agent"
+version = "1.0.0"
+description = "AI customer support agent platform: ticket triage, TF-IDF knowledge-base retrieval, suggested replies, sentiment, SLA tracking, escalation and analytics."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Arun Patil" }]
+keywords = ["customer-support", "helpdesk", "ticket-triage", "tf-idf", "ai-agent", "sla"]
+
+[project.urls]
+Homepage = "https://github.com/arun23133/ai-support-agent"
+# Zero runtime dependencies: Python standard library only.
+dependencies = []
+
+[project.scripts]
+ai-support-agent = "ai_support_agent.cli:main"
+
+[tool.setuptools]
+packages = ["ai_support_agent"]
